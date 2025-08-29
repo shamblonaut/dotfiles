@@ -1,0 +1,8 @@
+[user]
+	name = Shaheem Niyaz
+  email = shaheembn@gmail.com
+  username = shamblonaut
+[init]
+  defaultBranch = main
+[core]
+  editor = nvim
